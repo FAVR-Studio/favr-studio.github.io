@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["MN67FATVVG.com.favr.disappear"],
+        "components": [{ "/": "/disappear-site/d/*", "#": "?*", "comment": "A duel's link. The page without a duel stays a page." }]
+      },
+      {
+        "appIDs": ["MN67FATVVG.com.persianmorningstar.disappear.dev"],
+        "components": [{ "/": "/disappear-site/d/*", "#": "?*", "comment": "The test app, only on phones without the one above." }]
+      }
+    ]
+  }
+}
